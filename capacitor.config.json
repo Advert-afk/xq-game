@@ -1,0 +1,8 @@
+{
+  "appId": "com.xqgame.app",
+  "appName": "中国象棋",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
